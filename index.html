@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>💌 هدية غرامية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- الخط العربي الغرامي -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="love letter 2.css" />
+  <style>
+    /* تطبيق الخط العربي على جميع نصوص الرسالة */
+    .letter .words {
+      font-family: 'Amiri', serif !important;
+      font-size: 15px;
+      line-height: 1.5;
+      text-align: center;
+    }
+    
+    /* يمكن تعديل حجم الزرول أو الرسالة إذا تحب */
+    body {
+      font-family: 'Amiri', serif;
+    }
+  </style>
+</head>
+<body>
+  <div class="envlope-wrapper">
+    <div id="envelope" class="close">
+      <div class="front flap"></div>
+      <div class="front pocket"></div>
+      <div class="letter">
+        <div class="words line1">نغومتي</div>
+        <div class="words line2">لا السيف يفعل بي ما أنت فاعلة</div>
+        <div class="words line3">ولا لقاء عدوي مثل لقياك</div>
+        <div class="words line4">كل عام وأنت بخير، بحبك</div>
+      </div>
+      <div class="hearts">
+        <div class="heart a1"></div>
+        <div class="heart a2"></div>
+        <div class="heart a3"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reset">
+    <button id="open">Open</button>
+    <button id="reset">Close</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="love letter 2.js"></script>
+</body>
+</html>
